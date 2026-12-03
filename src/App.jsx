@@ -20,22 +20,22 @@ function ProjectVisual({ type }) {
         //   <div className="mock-sidebar"><b /><span /><span /><span /><span /></div>
         //   <div className="mock-main"><div className="mock-heading" /><div className="mock-cards"><i /><i /><i /></div><div className="mock-chart"><b /><b /><b /><b /><b /><b /><b /></div></div>
         // </div>
-         <img src="/libbi.png" alt="Libbi Home" />
+        <img src="/libbi.png" alt="Libbi Home" />
       )}
       {type === 'haifin' && (
         <img src="/haifin.png" alt="Haifin Home" />
       )}
       {type === 'consonance' && (
-         <img src="/consonance.png" alt="Consonance Home" />
+        <img src="/consonance.png" alt="Consonance Home" />
       )}
       {type === 'fragments' && (
-         <img src="/fragments.png" alt="Fragments Home" />
+        <img src="/fragments.png" alt="Fragments Home" />
       )}
       {type === 'commerce' && (
-         <img src="/directmacro.png" alt="DirectMacro Home" />
+        <img src="/directmacro.png" alt="DirectMacro Home" />
       )}
       {type === 'corporate' && (
-         <img src="/avanza.png" alt="Avanza Home" />
+        <img src="/avanza.png" alt="Avanza Home" />
       )}
     </div>
   )
@@ -73,13 +73,9 @@ function App() {
           <div className="hero-art">
             <div className="art-grid" />
             <div className="art-card">
-              <span className="art-index">SELECTED WORK / 2022—26</span>
-              <div className="art-monogram">M<span>.</span></div>
-              <div className="art-card-bottom"><span>DESIGN MINDED<br />ENGINEERING</span><span>01 — 06</span></div>
+              <img src='/hero-image.webp' alt='Hero image' />
             </div>
-            <div className="art-caption">Curious by nature. Focused on the details.</div>
           </div>
-          <div className="hero-foot"><span>SCROLL TO EXPLORE</span><span>01 / 04</span></div>
         </section>
 
         <section id="work" className="section-wrap work-section">
@@ -106,7 +102,22 @@ function App() {
 
         <section id="about" className="about-section">
           <div className="section-wrap about-grid">
-            <div><SectionLabel number="02">A little about me</SectionLabel></div>
+            <div><SectionLabel number="02">A little about me</SectionLabel>
+
+              <div class="mt-50">
+                <SectionLabel >Education:</SectionLabel>
+                <div class="experience-list"><article class="experience-item mt-50">
+                  <div class="experience-number">a)</div>
+                  <div class="experience-details"><h3>BS Computer Science</h3><div class="company-line">NFC-Institute of Engineering &
+                    Technology, Multan </div> </div><div class="experience-period">Oct 2017 - Sep 2021</div></article>
+                </div>
+                <div class="experience-list"><article class="experience-item mt-50">
+                  <div class="experience-number">b)</div>
+                  <div class="experience-details"><h3>F.Sc</h3><div class="company-line">Fazaia Degree College MRF, Kamra </div> </div><div class="experience-period">April 2014 - Aug 2016
+                  </div></article>
+                </div>
+              </div>
+            </div>
             <div className="about-content">
               <h2>Good interfaces make complex things feel simple.</h2>
               <p className="about-lead">I'm Mehr, a frontend developer with 4+ years of experience turning ideas and designs into dependable web experiences.</p>

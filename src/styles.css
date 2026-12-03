@@ -152,7 +152,8 @@ body{background:#f4f6f8;color:#111a24}
 .text-link{font-size:13px;color:#f4f7fa}
 .hero-art{height:470px}
 .art-grid{inset:0;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px)}
-.art-card{width:min(390px,82%);height:405px;background:linear-gradient(145deg,#d5f58d,#93c95b);box-shadow:22px 22px 0 #ffffff12;transform:rotate(3deg);padding:28px}
+.art-card{width:min(420px,88%);height:480px;background:linear-gradient(145deg,#d5f58d,#93c95b);box-shadow:22px 22px 0 #ffffff12;transform:rotate(3deg);padding:16px}
+.art-card img {height: 100%; object-fit: cover;}
 .art-index{font-size:10px;color:#344b25}
 .art-monogram{font-size:230px;color:#17251b;letter-spacing:-.15em}
 .art-monogram span{color:#f8fbef}
@@ -170,7 +171,7 @@ body{background:#f4f6f8;color:#111a24}
 .project-featured{padding:0 0 28px;grid-template-columns:1.15fr .85fr}
 .project-image-link{margin:0;border-radius:0}
 .project-visual,.project-featured .project-visual{height:280px}
-.project-visual img {height: 100%; object-fit: contain;}
+/* .project-visual img {height: 100%; object-fit: contain;} */
 .project-featured .project-visual{height:100%;min-height:390px}
 .project-meta,.project-title-row,.project-description,.project-contribution,.tag-list{margin-left:25px;margin-right:25px}
 .project-featured .project-meta,.project-featured .project-title-row,.project-featured .project-description,.project-featured .project-contribution,.project-featured .tag-list{margin-left:0;margin-right:25px}
@@ -237,6 +238,7 @@ body{background:#f4f6f8;color:#111a24}
  .project-featured .project-meta,.project-featured .project-title-row,.project-featured .project-description,.project-featured .project-contribution,.project-featured .tag-list{grid-column:1;margin-left:25px;margin-right:25px}
  .project-featured .project-meta{margin-top:23px}
  .about-grid{gap:35px}
+  .project-visual img {height: 100%; object-fit: cover;}
 }
 @media(max-width:560px){
  .site-header{height:72px}
@@ -251,6 +253,7 @@ body{background:#f4f6f8;color:#111a24}
  .work-section,.experience-section,.contact-section{padding-top:82px;padding-bottom:90px}
  .project-grid{row-gap:35px}
  .project-visual,.project-featured .project-visual{height:235px}
+ .project-visual img {height: 100%; object-fit: cover;}
  .project-title-row h3{font-size:27px}
  .project-description{font-size:13px}
  .about-section{padding:85px 0}
@@ -268,4 +271,8 @@ body{background:#f4f6f8;color:#111a24}
  .contact-grid h2{font-size:48px}
  .contact-grid>div:first-child>p{font-size:13px}
  .site-footer{padding:22px 0;gap:14px}
+}
+
+.mt-50 {
+  margin-top: 50px;
 }

@@ -15,7 +15,7 @@ export const profile = {
 export const experience = [
   {
     company: 'Funavry Technologies',
-    role: 'Software Engineer',
+    role: 'UI/UX Developer',
     period: 'Oct 2025 — Present',
     location: 'Islamabad, Pakistan',
     description:
@@ -24,11 +24,20 @@ export const experience = [
   },
   {
     company: 'Avanza Innovations',
-    role: 'Frontend Developer',
-    period: 'Previous experience',
+    role: 'UI Developer',
+    period: 'Nov 2024 - Nov 2025',
     location: 'Pakistan',
     description:
       'Built frontend experiences for fintech and enterprise products, collaborating with design and backend teams to deliver dashboards, forms and workflow-driven interfaces.',
+    stack: ['React', 'JavaScript', 'Ant Design', 'Bootstrap'],
+  },
+  {
+    company: 'Cubix',
+    role: 'UI/UX Developer',
+    period: 'Aug 2022 - Nov 2024',
+    location: 'Pakistan',
+    description:
+      'Developed responsive frontend interfaces using React.js, HTML5, CSS3, and JS, Built and maintained reusable UI components for web applications',
     stack: ['React', 'JavaScript', 'Ant Design', 'Bootstrap'],
   },
   {
