@@ -55,7 +55,7 @@ export const projects = [
     featured: true,
     visual: 'libbi',
     link: '',
-    linkLabel: 'Add live project link',
+    linkLabel: 'https://inchannel.ai/',
   },
   {
     number: '02',
@@ -68,7 +68,7 @@ export const projects = [
     stack: ['React', 'Ant Design', 'Bootstrap', 'Charts'],
     visual: 'haifin',
     link: '',
-    linkLabel: 'Add live project link',
+    linkLabel: 'https://haifin.com/',
   },
   {
     number: '03',
